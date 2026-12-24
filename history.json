@@ -2,6 +2,28 @@
  "version": 1,
  "items": [
   {
+   "id": "261224-153414hr-mashkar6",
+   "t": "2026-12-24T13:34:15.751Z",
+   "name": "mashkar6",
+   "kind": "gif",
+   "file": "mashkar5.gif",
+   "sizeKB": 4996,
+   "dir": "uploads/261224-153414hr-mashkar6",
+   "thumb": "uploads/261224-153414hr-mashkar6/thumb.jpg",
+   "preview": "uploads/261224-153414hr-mashkar6/original.gif",
+   "previewType": "image/gif",
+   "fit": "cover",
+   "frames": 240,
+   "fps": 30,
+   "links": [
+    {
+     "screen": "idle",
+     "variant": "webp",
+     "pointer": "uploads/261224-153414hr-mashkar6/idle.json"
+    }
+   ]
+  },
+  {
    "id": "261224-153238mm-mashkar5",
    "t": "2026-12-24T13:32:40.275Z",
    "name": "mashkar5",
