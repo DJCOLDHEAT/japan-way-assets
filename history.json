@@ -2,6 +2,28 @@
  "version": 1,
  "items": [
   {
+   "id": "261224-155910lx-mashkar-idle1",
+   "t": "2026-12-24T13:59:13.217Z",
+   "name": "mashkar-idle1",
+   "kind": "gif",
+   "file": "mashkar_idle.gif",
+   "sizeKB": 860,
+   "dir": "uploads/261224-155910lx-mashkar-idle1",
+   "thumb": "uploads/261224-155910lx-mashkar-idle1/thumb.jpg",
+   "preview": "uploads/261224-155910lx-mashkar-idle1/original.gif",
+   "previewType": "image/gif",
+   "fit": "cover",
+   "frames": 240,
+   "fps": 30,
+   "links": [
+    {
+     "screen": "idle",
+     "variant": "webp",
+     "pointer": "uploads/261224-155910lx-mashkar-idle1/idle.json"
+    }
+   ]
+  },
+  {
    "id": "261224-1548360u-mashkar8",
    "t": "2026-12-24T13:48:38.064Z",
    "name": "mashkar8",
